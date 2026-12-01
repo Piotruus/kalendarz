@@ -10,7 +10,70 @@ total-days: 24
 premium-permission: "kalendarz.premium"
 
 gui:
-  title: "&8Kalendarz Adwentowy"
+  title-normal: "&8Kalendarz Adwentowy"
+  title-premium: "&8Premium Karnet"
+  # Material tla pustych slotow (np. BLACK_STAINED_GLASS_PANE). Puste = brak tla, jak na screenach.
+  filler: ""
+
+# Przycisk Kalendarza Premium (prawy dolny rog w Normalnym) i przedmiot zakupu w podgladzie Premium.
+# Placeholdery: {cena} {stara-cena} {znizka}
+premium-info:
+  name: "&d&lPremium Karnet"
+  cena: "150 vPLN"
+  stara-cena: "387 vPLN"
+  znizka: "-51%"
+  # Komenda wykonywana PRZEZ GRACZA po kliknieciu "kup" (bez /, {player} = nick). Puste = tylko wiadomosc.
+  purchase-command: ""
+  # Komenda wykonywana przez KONSOLE po kliknieciu (opcjonalnie, np. otwarcie sklepu): np. "sklep open {player}"
+  purchase-console-command: ""
+  purchase-message: "&7Karnet Premium kupisz w sklepie serwera."
+  # Opis przycisku w Normalnym, gdy gracz NIE ma karnetu
+  lore:
+    - ""
+    - "&7Codziennie dodatkowe nagrody"
+    - "&7w kalendarzu adwentowym!"
+    - ""
+    - "&e» 16x Klucz zwierzaków"
+    - "&e» 14x Klucz eventowy"
+    - "&e» Ranga 22 na 30 dni"
+    - "&e» 1x Klucz 22"
+    - ""
+    - "&fWartość nagród: &c&m{stara-cena}"
+    - "&fCena karnetu: &a{cena} &c({znizka})"
+    - "&7Nagrody z minionych dni odbierzesz od razu po zakupie!"
+    - ""
+    - "&eKliknij, aby zobaczyć nagrody"
+  # Opis przedmiotu zakupu (gorny srodek w podgladzie Premium)
+  lore-buy:
+    - ""
+    - "&7Codziennie dodatkowe nagrody"
+    - "&7w kalendarzu adwentowym!"
+    - ""
+    - "&e» 16x Klucz zwierzaków"
+    - "&e» 14x Klucz eventowy"
+    - "&e» Ranga 22 na 30 dni"
+    - "&e» 1x Klucz 22"
+    - ""
+    - "&fWartość nagród: &c&m{stara-cena}"
+    - "&fCena karnetu: &a{cena} &c({znizka})"
+    - "&7Nagrody z minionych dni odbierzesz od razu po zakupie!"
+    - ""
+    - "&aKliknij, aby kupić!"
+  # Opis przycisku, gdy gracz MA karnet
+  lore-owned:
+    - ""
+    - "&7Masz aktywny karnet Premium."
+    - ""
+    - "&aKliknij, aby otworzyć"
+
+# Przycisk Kalendarza Normalnego (prawy dolny rog w Premium)
+normal-info:
+  name: "&a&lKalendarz Normalny"
+  lore:
+    - ""
+    - "&7Codzienne nagrody dla każdego gracza."
+    - ""
+    - "&eKliknij, aby otworzyć"
 
 # Bon na karnet Premium
 voucher:
