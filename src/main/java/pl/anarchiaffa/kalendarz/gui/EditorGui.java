@@ -65,7 +65,7 @@ public final class EditorGui implements Listener {
         inv.setItem(48, Util.model(t == CalType.NORMAL ? 1003 : 1002, "&a&lEdytuj: Normalny", List.of("&7Kliknij, aby przełączyć")));
         inv.setItem(50, Util.model(t == CalType.PREMIUM ? 1005 : 1004, "&d&lEdytuj: Premium", List.of("&7Kliknij, aby przełączyć")));
         inv.setItem(49, Util.named(Material.BOOK, "&e&lEdytor kalendarza",
-                List.of("&7Wybierz dzień i włóż nagrody.", "&7Komendy: &f/kalendarzadmin komenda ..."))); 
+                List.of("&7Wybierz dzień i włóż nagrody.", "&7Komendy: &f/kalendarzadmin komenda ...")));
         p.openInventory(inv);
     }
 
@@ -185,7 +185,7 @@ public final class EditorGui implements Listener {
                 }
                 case SAVE -> {
                     saveItems(dh);
-                    Bukkit.getScheduler().runTask(plugin, p::closeInventory);
+                    Bukkit.getScheduler().runTask(plugin, () -> p.closeInventory());
                     Util.msg(p, "&aZapisano dzień &f" + dh.day + " &7(" + dh.type.label() + ")&a.");
                 }
                 case CLEAR -> {
