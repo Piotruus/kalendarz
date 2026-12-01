@@ -1,0 +1,40 @@
+name: KalendarzAdwentowy
+version: ${project.version}
+main: pl.anarchiaffa.kalendarz.KalendarzPlugin
+api-version: '1.21'
+author: Anarchia FFA
+description: Kalendarz Adwentowy (Normalny + Premium), bon Premium i event z bossem
+
+commands:
+  kalendarz:
+    description: Otwiera Kalendarz Adwentowy
+    aliases: [adwent]
+    usage: /kalendarz [normal|premium|skrzynka]
+  kalendarzadmin:
+    description: Panel administracyjny kalendarza
+    aliases: [kadmin]
+    permission: kalendarz.admin
+    usage: /kalendarzadmin help
+  bossadmin:
+    description: Panel administracyjny bossa
+    aliases: [bossa]
+    permission: kalendarz.admin
+    usage: /bossadmin help
+  event:
+    description: Teleport na arenę eventową
+    permission: kalendarz.event
+    usage: /event
+
+permissions:
+  kalendarz.use:
+    description: Dostęp do Kalendarza Normalnego
+    default: true
+  kalendarz.premium:
+    description: Dostęp do Kalendarza Premium (bez bona)
+    default: false
+  kalendarz.event:
+    description: Użycie /event
+    default: true
+  kalendarz.admin:
+    description: Komendy administracyjne
+    default: op

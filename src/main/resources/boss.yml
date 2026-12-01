@@ -1,0 +1,60 @@
+# ===== BOSS: ZIMOWY GRZMOT =====
+# Wiekszosc wartosci edytujesz w grze: /bossadmin panel
+
+name: "&b&lZimowy Grzmot"
+hp: 600.0
+damage: 8.0
+speed: 0.28
+knockback-resistance: 0.8
+scale: 1.6
+y-offset: 0.0
+yaw-offset: 180.0
+model-cmd: 2001
+
+time-limit-min: 12
+countdown-seconds: 60
+spawn-times:
+  - "18:00"
+  - "21:00"
+
+# Progi faz (ulamek HP)
+phase2: 0.7
+phase3: 0.4
+
+# Umiejetnosci (sekundy)
+minion-interval: 25
+minion-count: 3
+freeze-interval: 20
+freeze-seconds: 8
+icicle-interval: 12
+slam-interval: 18
+slam-radius: 7.0
+slam-damage: 8.0
+blizzard-radius: 20.0
+blizzard-damage: 1.0
+
+# Minimalne obrazenia, zeby dostac nagrode za udzial
+min-damage: 50.0
+
+# Zabezpieczenia areny
+protect-pearls: true
+protect-elytra: true
+protect-blocks: true
+
+arena:
+  world: "world"
+  x: 0.0
+  y: 100.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+  radius: 40.0
+
+# Nagrody: items edytujesz w GUI (/bossadmin nagroda gui <klucz>),
+# komendy: /bossadmin nagroda komenda dodaj <klucz> <komenda z {player}>
+rewards:
+  top1: { items: [], commands: [] }
+  top2: { items: [], commands: [] }
+  top3: { items: [], commands: [] }
+  udzial: { items: [], commands: [] }
+  ostatni: { items: [], commands: [] }

@@ -1,0 +1,34 @@
+# ===== KALENDARZ ADWENTOWY =====
+prefix: "&6[Adwent] &7"
+timezone: "Europe/Warsaw"
+
+# Co ile godzin mozna odebrac kolejny prezent (liczone od ostatniego odbioru)
+cooldown-hours: 24
+# Liczba dni (maksymalnie 24 - tyle miesci GUI)
+total-days: 24
+# Permisja dajaca Premium bez bona (np. z rangi)
+premium-permission: "kalendarz.premium"
+
+gui:
+  title: "&8Kalendarz Adwentowy"
+
+# Bon na karnet Premium
+voucher:
+  name: "&6&lZłota Gwiazda Adwentu"
+  lore:
+    - "&7Bon na karnet &dPremium&7."
+    - "&7Aktywuje Kalendarz Premium."
+    - ""
+    - "&aKliknij PPM, aby użyć"
+  custom-model-data: 1001
+
+# Wartosci CustomModelData z texture packa (item PAPER)
+models:
+  tab-normal: 1002
+  tab-normal-active: 1003
+  tab-premium: 1004
+  tab-premium-active: 1005
+  day-collected: 1006
+  day-ready: 1007
+  day-next: 1008
+  day-locked: 1009
